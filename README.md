@@ -4,4 +4,6 @@
 
 This entry pairs autonomous physical-world tool use with cold billing logic to turn a biometric bypass into domestic dread.
 
+Run `python3 main.py` to write the 243-character UTF-8 entry to `/output/entry.txt`.
+
 Competition: [Two-Sentence AI Horror on make.fun](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9)
